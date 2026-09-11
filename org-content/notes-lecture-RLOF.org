@@ -83,7 +83,7 @@ two terms represent the gravity of each star, respectively, and the
 last term represents the centrifugal force.
 
 Taking the gradient, the gravitational force from the combined masses
-of the stars in the binary is F=-\nabla \Phi(\mathbf{r}). But because we are
+of the stars in the binary is $F=-\nabla \Phi(\mathbf{r})$. But because we are
 in non-inertial frame, there is also another term to add to the
 momentum equation which cannot be expressed as a potential, because it
 depends on the velocity of the test mass m: the Coriolis force \prop
